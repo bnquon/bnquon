@@ -8,14 +8,14 @@ linkedin → [me](https://linkedin.com/in/Brandon-Quon)
 ### what i'm up to
 
 <!-- ACTIVITY_START -->
+↳ opened [issue #15](https://github.com/sfusurge/JourneyHacks27/issues/15) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
+↳ merged [PR #13](https://github.com/sfusurge/JourneyHacks27/pull/13) into [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ reviewed [PR #14](https://github.com/sfusurge/JourneyHacks27/pull/14) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ reviewed [PR #10](https://github.com/sfusurge/JourneyHacks27/pull/10) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ opened [PR #13](https://github.com/sfusurge/JourneyHacks27/pull/13) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ reviewed [PR #9](https://github.com/sfusurge/JourneyHacks27/pull/9) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ merged [PR #8](https://github.com/sfusurge/JourneyHacks27/pull/8) into [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
-↳ opened [PR #8](https://github.com/sfusurge/JourneyHacks27/pull/8) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
-↳ opened [issue #7](https://github.com/sfusurge/JourneyHacks27/issues/7) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
-↳ opened [issue #6](https://github.com/sfusurge/JourneyHacks27/issues/6) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)
+↳ opened [PR #8](https://github.com/sfusurge/JourneyHacks27/pull/8) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)
 <!-- ACTIVITY_END -->
 
 ### projects
