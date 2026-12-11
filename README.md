@@ -1,9 +1,12 @@
 ## Brandon Quon <img src="./terminal-ghost.gif" alt="Terminal ghost" width="48" height="52" align="absmiddle">
 
-2x Software Engineer Intern · Technical Lead @ SFU Blueprint · previously Mobile App Development Team Lead @ Enactus SFU
+I study computer science at SFU and co-lead tech at SFU Surge.
 
-currently → contributing to open source and building [orson](https://github.com/bnquon/orson) - postman for events 🐻  
-linkedin → [me](https://linkedin.com/in/Brandon-Quon)  
+these days → building websites for hackathons like JourneyHacks and StormHacks  
+side project → [Orson](https://github.com/bnquon/orson), a desktop debugger for Kafka events 🐻  
+open source → contributions to Zen Browser and Beekeeper Studio  
+previously → led a team building a volunteer platform at SFU Blueprint and co-led mobile development for Unify Social  
+linkedin → [me](https://www.linkedin.com/in/brandon-quon/)
 
 ### what i'm up to
 
@@ -26,4 +29,4 @@ linkedin → [me](https://linkedin.com/in/Brandon-Quon)
 
 [**IntervU**](https://devpost.com/software/intervu-852wre) — AI interviewer · StormHacks finalist · top 3 / 220
 
-[**LinkedIn Job Counter**](https://github.com/bnquon/linkedin-job-counter) — Chrome extension · 450+ installs
+[**LinkedIn Job Counter**](https://github.com/bnquon/linkedin-job-counter) — Chrome extension · 1,700+ installs but discontinued :(
