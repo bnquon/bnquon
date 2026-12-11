@@ -1,6 +1,6 @@
 ## Brandon Quon <img src="./terminal-ghost.gif" alt="Terminal ghost" width="48" height="52" align="absmiddle">
 
-I study computer science at SFU and co-lead tech at SFU Surge.
+I study computer science at SFU and co-lead tech at [SFU Surge](https://sfusurge.com/).
 
 these days → building websites for hackathons like JourneyHacks and StormHacks  
 side project → [Orson](https://github.com/bnquon/orson), a desktop debugger for Kafka events 🐻  
