@@ -17,8 +17,8 @@ linkedin → [me](https://www.linkedin.com/in/brandon-quon/)
 ↳ reviewed [PR #14](https://github.com/sfusurge/JourneyHacks27/pull/14) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ reviewed [PR #10](https://github.com/sfusurge/JourneyHacks27/pull/10) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ opened [PR #13](https://github.com/sfusurge/JourneyHacks27/pull/13) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
-↳ reviewed [PR #9](https://github.com/sfusurge/JourneyHacks27/pull/9) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
-↳ merged [PR #8](https://github.com/sfusurge/JourneyHacks27/pull/8) into [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)
+↳ merged [PR #8](https://github.com/sfusurge/JourneyHacks27/pull/8) into [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
+↳ merged [PR #8](https://github.com/Mark-Vu/fare-frontend/pull/8) into [Mark-Vu/fare-frontend](https://github.com/Mark-Vu/fare-frontend)
 <!-- ACTIVITY_END -->
 
 ### projects
