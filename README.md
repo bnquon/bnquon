@@ -14,11 +14,11 @@ linkedin → [me](https://www.linkedin.com/in/brandon-quon/)
 ↳ reviewed [PR #17](https://github.com/sfusurge/JourneyHacks27/pull/17) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ opened [issue #15](https://github.com/sfusurge/JourneyHacks27/issues/15) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ merged [PR #13](https://github.com/sfusurge/JourneyHacks27/pull/13) into [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
-↳ reviewed [PR #14](https://github.com/sfusurge/JourneyHacks27/pull/14) in [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ merged [PR #8](https://github.com/sfusurge/JourneyHacks27/pull/8) into [sfusurge/JourneyHacks27](https://github.com/sfusurge/JourneyHacks27)  
 ↳ merged [PR #8](https://github.com/Mark-Vu/fare-frontend/pull/8) into [Mark-Vu/fare-frontend](https://github.com/Mark-Vu/fare-frontend)  
 ↳ merged [PR #7](https://github.com/kimtjdaniel/fare-orchestrator-service/pull/7) into [kimtjdaniel/fare-orchestrator-service](https://github.com/kimtjdaniel/fare-orchestrator-service)  
-↳ merged [PR #5](https://github.com/Mark-Vu/fare-frontend/pull/5) into [Mark-Vu/fare-frontend](https://github.com/Mark-Vu/fare-frontend)
+↳ merged [PR #5](https://github.com/Mark-Vu/fare-frontend/pull/5) into [Mark-Vu/fare-frontend](https://github.com/Mark-Vu/fare-frontend)  
+↳ merged [PR #4](https://github.com/Mark-Vu/fare-frontend/pull/4) into [Mark-Vu/fare-frontend](https://github.com/Mark-Vu/fare-frontend)
 <!-- ACTIVITY_END -->
 
 ### projects
